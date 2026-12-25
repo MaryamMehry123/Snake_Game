@@ -1,6 +1,8 @@
 🐍 Snake Game
 A classic Snake Game built in Python. Control the snake, eat the food, grow longer, and avoid hitting the walls or yourself.
 
+
+
 ✨ Features
 Classic snake gameplay with keyboard controls
 
@@ -12,23 +14,8 @@ Smooth, grid-based movement
 
 Simple and clean interface
 
-🛠️ Tech Stack
-Python 3
 
-Turtle (or Pygame — adjust to whichever you used)
 
-Replace the line above with the library you actually used, e.g. pygame or turtle.
-
-📦 Installation
-Clone the repository:
-
-bash
-git clone https://github.com/MaryamMehry123/YOUR-REPO-NAME.git
-cd YOUR-REPO-NAME
-Install dependencies (if using Pygame):
-
-bash
-pip install pygame
 🎮 Controls
 Key	Action
 ↑ / W	Move Up
